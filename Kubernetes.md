@@ -3,7 +3,7 @@
 2. Features
 3. References
 
-# Introduction
+## Introduction
 * Kubernetes is a container orchestration tool 
 * A group of nodes form a Kubernetes cluster
 * Kubernetes runs containers in groups called pods
@@ -11,7 +11,7 @@
 * Kubernetes deployments control rollout and rollback of pods
 * kubectl command is the primary way to interact with Kubernetes
 
-# Features
+## Features
 * Building clusters from mix of physical and virtual infrastructure.
 * Automated deployment rollout and rollback. 
 * Seamless horizontal scaling. 
@@ -25,5 +25,5 @@
 * Role based access control. 
 * High availability configurations.
 
-# References
+## References
 * https://cloudacademy.com/course/introduction-to-kubernetes/
