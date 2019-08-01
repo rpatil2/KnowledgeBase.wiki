@@ -25,13 +25,12 @@
 * Role based access control. 
 * High availability configurations.
 
-The following authorization plug-in implementations are available, and are selected by a flag:
---authorization-mode=AlwaysDeny blocks all requests (used in tests).
---authorization-mode=AlwaysAllow allows all requests; use if you don’t need authorization.
---authorization-mode=ABAC allows for a simple local-file-based user-configured authorization policy. ABAC stands for Attribute-Based Access Control. authorization policy.
---authorization-mode=RBAC is an experimental implementation which allows for authorization to be driven by the Kubernetes API. RBAC stands for Roles-Based Access Control.
---authorization-mode=Webhook allows for authorization to be driven by a remote service using REST.
- Learn More: 
+	The following authorization plug-in implementations are available, and are selected by a flag:
+	--authorization-mode=AlwaysDeny blocks all requests (used in tests).
+	--authorization-mode=AlwaysAllow allows all requests; use if you don’t need authorization.
+	--authorization-mode=ABAC allows for a simple local-file-based user-configured authorization policy. ABAC stands for Attribute-Based Access Control. authorization policy.
+	--authorization-mode=RBAC is an experimental implementation which allows for authorization to be driven by the Kubernetes API. RBAC stands for Roles-Based Access Control.
+	--authorization-mode=Webhook allows for authorization to be driven by a remote service using REST.
 
 ## References
 * https://cloudacademy.com/course/introduction-to-kubernetes/
