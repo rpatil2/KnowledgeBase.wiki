@@ -25,6 +25,8 @@
 * Role based access control. 
 * High availability configurations.
 
+## Authorization Modes
+[Authorization Overview](https://kubernetes.io/docs/reference/access-authn-authz/authorization/)
 ```
 The following authorization plug-in implementations are available, and are selected by a flag:
 --authorization-mode=AlwaysDeny blocks all requests (used in tests).
